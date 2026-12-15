@@ -1,0 +1,15 @@
+Card Serial: T-01
+
+User Story:
+
+As a registered member,
+I want to log in using my username and password,
+So that I can securely access my account.
+
+Acceptance Criteria:
+
+1. The user can enter a username.
+2. The user can enter a password.
+3. The system validates login information.
+4. The user can access the account with valid credentials.
+5. An error message appears for invalid credentials. 
