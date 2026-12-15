@@ -1,0 +1,13 @@
+Card ID: T-02
+
+Title: Cashier Login
+
+User Story:
+
+As a cashier, I want to log in with my e-mail and password so that I can access my account and features.
+
+Acceptance Criteria:
+
+1. Valid credentials of an active account allow login.
+2. Incorrect credentials show an error message.
+3. Inactive accounts cannot log in.
